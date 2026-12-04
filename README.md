@@ -12,3 +12,13 @@ Open `g0280_farm_manager.html` directly in any modern browser.
 - **Keyboard Movement:** `W/A/S/D` or `Arrow Keys` (`Space` acts on nearest plot or well)
 - **Tools (`1`–`6`):** `1` Hoe / Clear, `2` Turnip, `3` Sweet Corn, `4` Sunflower, `5` Water Can, `6` Scarecrow
 - **Utility Keys:** `P` Pause / Resume, `R` Restart stage
+
+## Seasonal Crops
+
+Planting or harvesting in a crop's ideal season grants **2× Gold** and **1.25× growth speed**.
+
+| Crop | Ideal Season | Grow Time | Water Drain/s | Base Gold |
+|---|---|---|---|---|
+| Turnip | Spring | 10.5s | 0.055 | 45 G |
+| Sweet Corn | Summer | 13.0s | 0.070 | 65 G |
+| Sunflower | Summer | 15.5s | 0.090 | 95 G |
