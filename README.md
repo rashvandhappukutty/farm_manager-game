@@ -22,3 +22,12 @@ Planting or harvesting in a crop's ideal season grants **2× Gold** and **1.25×
 | Turnip | Spring | 10.5s | 0.055 | 45 G |
 | Sweet Corn | Summer | 13.0s | 0.070 | 65 G |
 | Sunflower | Summer | 15.5s | 0.090 | 95 G |
+
+## Hazards & Field Defense
+
+- **Hungry Crows:** Fly in and peck crop growth; shoo by clicking them or walking within `46px` (`+15G`)
+- **Scarecrows (Tool 6):** Guard a **3×3 plot radius** against crows, weeds, and gophers; reclaim with the Hoe tool
+- **Spreading Weeds:** Halt crop growth and spread orthogonally unless cleared with Hoe/click
+- **Burrowing Gophers (Stages 4–5):** Emerge for `4.5s` before destroying a crop; click/walk to bonk (`+20G`)
+- **Flash Rainstorms (Stages 4–5):** Automatically water all plots for `5.5s` but spawn slowing mud puddles and weeds
+- **Stone Well Reserves (Stages 3–5):** Limited well capacity that regenerates continuously
