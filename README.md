@@ -31,3 +31,13 @@ Planting or harvesting in a crop's ideal season grants **2× Gold** and **1.25×
 - **Burrowing Gophers (Stages 4–5):** Emerge for `4.5s` before destroying a crop; click/walk to bonk (`+20G`)
 - **Flash Rainstorms (Stages 4–5):** Automatically water all plots for `5.5s` but spawn slowing mud puddles and weeds
 - **Stone Well Reserves (Stages 3–5):** Limited well capacity that regenerates continuously
+
+## Stages & Targets
+
+| Stage | Name | Grid | Season Length | Crop Target | Gold Target |
+|---|---|---|---|---|---|
+| 1 | Sunny Valley | 4×3 | 42s × 2 | 8 | 360 G |
+| 2 | Crow & Blight Meadow | 4×3 | 45s × 2 | 11 | 560 G |
+| 3 | Heatwave Ridge | 5×3 | 46s × 2 | 13 | 780 G |
+| 4 | Storm & Gopher Hollow | 5×3 | 48s × 2 | 15 | 950 G |
+| 5 | Grand Harvest Mastery | 5×4 | 50s × 2 | 20 | 1350 G |
